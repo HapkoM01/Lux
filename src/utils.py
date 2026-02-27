@@ -3,7 +3,7 @@ import os
 import json
 import logging
 from datetime import datetime
-from typing import Any, Dict, List, Optional
+from typing import Dict, List
 
 import pandas as pd
 import requests
@@ -16,6 +16,7 @@ logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s - %(levelname)s - %(message)s"
 )
+
 
 def load_transactions() -> pd.DataFrame:
     """Загружает транзакции из Excel-файла."""

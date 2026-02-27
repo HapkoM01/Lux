@@ -1,9 +1,9 @@
 """Функции для генерации JSON-ответов веб-страниц."""
 import json
+import logging
 from datetime import datetime
 from typing import Any, Dict
 
-import pandas as pd
 
 from src.utils import (
     get_currency_rate,

@@ -1,5 +1,4 @@
 import datetime
-import pytest
 from unittest.mock import patch, MagicMock
 
 from src.utils import (
@@ -7,7 +6,6 @@ from src.utils import (
     get_currency_rate,
     get_stock_price,
     load_user_settings,
-    load_transactions,
 )
 
 
@@ -85,6 +83,7 @@ def test_get_stock_price_no_api_key(mock_getenv):
 def test_load_user_settings_exists(tmp_path, monkeypatch):
     settings_file = tmp_path / "user_settings.json"
     settings_file.write_text('{"user_currencies": ["USD", "EUR"], "user_stocks": ["AAPL", "GOOGL"]}')
+
     def fake_open(*args, **kwargs):
         if args[0] == "user_settings.json":
             return settings_file.open(*args[1:], **kwargs)
