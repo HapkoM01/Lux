@@ -1,5 +1,4 @@
 import pytest
-import pandas as pd
 
 from src.services import investment_piggy_bank
 

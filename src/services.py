@@ -1,10 +1,7 @@
 """Бизнес-логика сервисов."""
-from datetime import datetime
 from typing import List, Dict, Any
 
 import pandas as pd
-
-from src.utils import load_transactions
 
 
 def investment_piggy_bank(

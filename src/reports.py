@@ -1,10 +1,9 @@
 """Формирование отчётов."""
 from datetime import datetime
-from typing import Optional
+from typing import Optional, Dict, Any
+
 
 import pandas as pd
-
-from src.utils import load_transactions
 
 
 def spending_by_category_report(
